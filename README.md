@@ -2,6 +2,8 @@
 
 A web app for tracking who owes you, whom you owe, and how much is left to pay. Amounts are in somoni (TJS).
 
+**[Open the live site](https://debt-manager-one.vercel.app)**
+
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/debts-dark.png">
 <img src="docs/screenshots/debts-light.png" alt="The debts page: totals at the top, search and filters, and a table with a progress bar for each debt">
